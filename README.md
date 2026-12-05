@@ -1,5 +1,9 @@
 # Recomendações de Músicas
-Projeto DIO em parceria com a Neo4j de recomendações de músicas em grafo
+Projeto DIO em parceria com a Neo4j de recomendações de músicas em grafo.
+
+Consulta em linguagem cypher e visualização de gráficos para recomendações de músicas.
+
+Obs. Somente nome dos artistas ou bandas e nomes das músicas foram incluídos e os usuários. Não adicionando letras das músicas.
 
 # Exemplo de Gráfico de Recomendação
 
